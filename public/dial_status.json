@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T21:10:18Z",
+  "generated_at": "2026-12-01T15:23:11Z",
   "requested_total": 139,
-  "found_total": 26,
-  "missing_total": 113,
+  "found_total": 24,
+  "missing_total": 115,
   "found": [
     {
       "dial": 100,
@@ -185,18 +185,6 @@
       "candidate_count": 1
     },
     {
-      "dial": 234,
-      "requested": "AZTECA_INTERNACIONAL_HD",
-      "tvg_id": "AZTECA_INTERNACIONAL_HD",
-      "reserved": false,
-      "matched_name": "Azteca Internacional (1080p)",
-      "group": "Familia y TV Abierta",
-      "country": "MX",
-      "state": "alive",
-      "url": "http://167.249.23.102:8000/play/a0a3/index.m3u8",
-      "candidate_count": 1
-    },
-    {
       "dial": 236,
       "requested": "TVE_HD",
       "tvg_id": "TVE_HD",
@@ -230,18 +218,6 @@
       "country": "US",
       "state": "alive",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8",
-      "candidate_count": 1
-    },
-    {
-      "dial": 273,
-      "requested": "HGTV_HD",
-      "tvg_id": "HGTV_HD",
-      "reserved": false,
-      "matched_name": "HGTV Latin America (1080p)",
-      "group": "Documentales y Cultura",
-      "country": "US",
-      "state": "alive",
-      "url": "http://38.87.224.19:2220/play/a01p/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -367,6 +343,7 @@
     "SPACE_HD",
     "ANTENA_3",
     "ADULT_SWIM_HD",
+    "AZTECA_INTERNACIONAL_HD",
     "HOLA_TV_HD",
     "NICK_JR_HD",
     "DISNEY_JR_HD",
@@ -380,6 +357,7 @@
     "DISCOVERY_CHANNEL_HD",
     "DISCOVERY_SCIENCE_HD",
     "TLC",
+    "HGTV_HD",
     "FOOD_NETWORK_HD",
     "DISCOVERY_TURBO_HD",
     "DISCOVERY_THEATER_HD",
@@ -1156,13 +1134,12 @@
       "dial": 234,
       "requested": "AZTECA_INTERNACIONAL_HD",
       "tvg_id": "AZTECA_INTERNACIONAL_HD",
-      "reserved": false,
-      "matched_name": "Azteca Internacional (1080p)",
-      "group": "Familia y TV Abierta",
-      "country": "MX",
-      "state": "alive",
-      "url": "http://167.249.23.102:8000/play/a0a3/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 235,
@@ -1347,13 +1324,12 @@
       "dial": 273,
       "requested": "HGTV_HD",
       "tvg_id": "HGTV_HD",
-      "reserved": false,
-      "matched_name": "HGTV Latin America (1080p)",
-      "group": "Documentales y Cultura",
-      "country": "US",
-      "state": "alive",
-      "url": "http://38.87.224.19:2220/play/a01p/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 274,
