@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T13:54:26Z",
+  "generated_at": "2026-12-03T18:05:17Z",
   "requested_total": 139,
-  "found_total": 21,
-  "missing_total": 118,
+  "found_total": 25,
+  "missing_total": 114,
   "found": [
     {
       "dial": 100,
@@ -101,6 +101,30 @@
       "candidate_count": 1
     },
     {
+      "dial": 202,
+      "requested": "STAR_CHANNEL_HD",
+      "tvg_id": "STAR_CHANNEL_HD",
+      "reserved": false,
+      "matched_name": "Star Channel Latin America South",
+      "group": "Peliculas - Drama y Series",
+      "country": "US",
+      "state": "alive",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8",
+      "candidate_count": 1
+    },
+    {
+      "dial": 209,
+      "requested": "AXN_HD",
+      "tvg_id": "AXN_HD",
+      "reserved": false,
+      "matched_name": "AXN Latin America South",
+      "group": "Peliculas - Cine",
+      "country": "US",
+      "state": "alive",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8",
+      "candidate_count": 1
+    },
+    {
       "dial": 210,
       "requested": "SONY_HD",
       "tvg_id": "SONY_HD",
@@ -110,6 +134,18 @@
       "country": "AR",
       "state": "alive",
       "url": "http://138.121.15.230:9002/SONY/index.m3u8",
+      "candidate_count": 1
+    },
+    {
+      "dial": 212,
+      "requested": "WARNER_CHANNEL_HD",
+      "tvg_id": "WARNER_CHANNEL_HD",
+      "reserved": false,
+      "matched_name": "Warner Channel Mexico (1080p) [Geo-blocked]",
+      "group": "Peliculas - Cine",
+      "country": "US",
+      "state": "alive",
+      "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -146,6 +182,18 @@
       "country": "AR",
       "state": "alive",
       "url": "https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8",
+      "candidate_count": 1
+    },
+    {
+      "dial": 228,
+      "requested": "LIFETIME_HD",
+      "tvg_id": "LIFETIME_HD",
+      "reserved": false,
+      "matched_name": "Lifetime Latin America Mexico (1080p)",
+      "group": "Entretenimiento",
+      "country": "US",
+      "state": "alive",
+      "url": "https://streaming.onnethn.com/LIFETIME/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -289,14 +337,11 @@
     "BBC_NEWS_HD",
     "DW_LATINOAMÉRICA_SD",
     "TV5_MONDE_SD",
-    "STAR_CHANNEL_HD",
     "FX_HD",
     "UNIVERSAL_TV_HD",
     "AMC_HD",
     "TNT_NOVELAS_HD",
-    "AXN_HD",
     "TNT_SERIES_HD",
-    "WARNER_CHANNEL_HD",
     "ID_HD",
     "TELEMUNDO_HD",
     "A&E_HD",
@@ -306,7 +351,6 @@
     "MAS_CHIC_SD",
     "DISCOVERY_H&H_HD",
     "PASIONES_HD",
-    "LIFETIME_HD",
     "SPACE_HD",
     "ANTENA_3",
     "ADULT_SWIM_HD",
@@ -819,12 +863,13 @@
       "dial": 202,
       "requested": "STAR_CHANNEL_HD",
       "tvg_id": "STAR_CHANNEL_HD",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "Star Channel Latin America South",
+      "group": "Peliculas - Drama y Series",
+      "country": "US",
+      "state": "alive",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 204,
@@ -874,12 +919,13 @@
       "dial": 209,
       "requested": "AXN_HD",
       "tvg_id": "AXN_HD",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "AXN Latin America South",
+      "group": "Peliculas - Cine",
+      "country": "US",
+      "state": "alive",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 210,
@@ -908,12 +954,13 @@
       "dial": 212,
       "requested": "WARNER_CHANNEL_HD",
       "tvg_id": "WARNER_CHANNEL_HD",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "Warner Channel Mexico (1080p) [Geo-blocked]",
+      "group": "Peliculas - Cine",
+      "country": "US",
+      "state": "alive",
+      "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 213,
@@ -1054,12 +1101,13 @@
       "dial": 228,
       "requested": "LIFETIME_HD",
       "tvg_id": "LIFETIME_HD",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "Lifetime Latin America Mexico (1080p)",
+      "group": "Entretenimiento",
+      "country": "US",
+      "state": "alive",
+      "url": "https://streaming.onnethn.com/LIFETIME/index.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 230,
