@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T18:05:17Z",
+  "generated_at": "2026-12-04T13:23:03Z",
   "requested_total": 139,
-  "found_total": 25,
-  "missing_total": 114,
+  "found_total": 26,
+  "missing_total": 113,
   "found": [
     {
       "dial": 100,
@@ -137,18 +137,6 @@
       "candidate_count": 1
     },
     {
-      "dial": 212,
-      "requested": "WARNER_CHANNEL_HD",
-      "tvg_id": "WARNER_CHANNEL_HD",
-      "reserved": false,
-      "matched_name": "Warner Channel Mexico (1080p) [Geo-blocked]",
-      "group": "Peliculas - Cine",
-      "country": "US",
-      "state": "alive",
-      "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
-      "candidate_count": 1
-    },
-    {
       "dial": 218,
       "requested": "USA_HD",
       "tvg_id": "USA_HD",
@@ -197,6 +185,18 @@
       "candidate_count": 1
     },
     {
+      "dial": 232,
+      "requested": "ANTENA_3",
+      "tvg_id": "ANTENA_3",
+      "reserved": false,
+      "matched_name": "Antena 3 Internacional (1080p)",
+      "group": "Entretenimiento",
+      "country": "ES",
+      "state": "alive",
+      "url": "http://138.59.177.78:9999/play/a08q/index.m3u8",
+      "candidate_count": 1
+    },
+    {
       "dial": 236,
       "requested": "TVE_HD",
       "tvg_id": "TVE_HD",
@@ -242,6 +242,18 @@
       "country": "ES",
       "state": "alive",
       "url": "https://1211313014.rsc.cdn77.org/1211313014/index.m3u8",
+      "candidate_count": 1
+    },
+    {
+      "dial": 301,
+      "requested": "FOX",
+      "tvg_id": "FOX",
+      "reserved": false,
+      "matched_name": "FOX (1080p)",
+      "group": "Deportes",
+      "country": "MX",
+      "state": "alive",
+      "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -342,6 +354,7 @@
     "AMC_HD",
     "TNT_NOVELAS_HD",
     "TNT_SERIES_HD",
+    "WARNER_CHANNEL_HD",
     "ID_HD",
     "TELEMUNDO_HD",
     "A&E_HD",
@@ -352,7 +365,6 @@
     "DISCOVERY_H&H_HD",
     "PASIONES_HD",
     "SPACE_HD",
-    "ANTENA_3",
     "ADULT_SWIM_HD",
     "AZTECA_INTERNACIONAL_HD",
     "HOLA_TV_HD",
@@ -381,7 +393,6 @@
     "ESNE_SD",
     "ENLACE_SD",
     "FILM_&_ARTS_HD",
-    "FOX",
     "ESPN_HD",
     "TVC_DEPORTES_HD",
     "ESPN_2_HD",
@@ -954,13 +965,12 @@
       "dial": 212,
       "requested": "WARNER_CHANNEL_HD",
       "tvg_id": "WARNER_CHANNEL_HD",
-      "reserved": false,
-      "matched_name": "Warner Channel Mexico (1080p) [Geo-blocked]",
-      "group": "Peliculas - Cine",
-      "country": "US",
-      "state": "alive",
-      "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 213,
@@ -1124,12 +1134,13 @@
       "dial": 232,
       "requested": "ANTENA_3",
       "tvg_id": "ANTENA_3",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "Antena 3 Internacional (1080p)",
+      "group": "Entretenimiento",
+      "country": "ES",
+      "state": "alive",
+      "url": "http://138.59.177.78:9999/play/a08q/index.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 233,
@@ -1491,12 +1502,13 @@
       "dial": 301,
       "requested": "FOX",
       "tvg_id": "FOX",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "FOX (1080p)",
+      "group": "Deportes",
+      "country": "MX",
+      "state": "alive",
+      "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 302,
