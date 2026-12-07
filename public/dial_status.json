@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T17:02:34Z",
+  "generated_at": "2026-12-07T07:27:31Z",
   "requested_total": 139,
-  "found_total": 26,
-  "missing_total": 113,
+  "found_total": 27,
+  "missing_total": 112,
   "found": [
     {
       "dial": 100,
@@ -293,6 +293,18 @@
       "candidate_count": 1
     },
     {
+      "dial": 424,
+      "requested": "TCM_HD",
+      "tvg_id": "TCM_HD",
+      "reserved": false,
+      "matched_name": "TCM Latin America South (1080p)",
+      "group": "Entretenimiento",
+      "country": "US",
+      "state": "alive",
+      "url": "http://45.171.64.30:6060/play/a014/index.m3u8",
+      "candidate_count": 1
+    },
+    {
       "dial": 430,
       "requested": "MULTIPREMIER_HD",
       "tvg_id": "MULTIPREMIER_HD",
@@ -420,7 +432,6 @@
     "CMC_DELAY_SD",
     "CMC_SD",
     "EUROCHANNEL_SD",
-    "TCM_HD",
     "CINE_LATINO_SD",
     "MULTICINEMA_HD",
     "CÍNEMA_HD",
@@ -1847,12 +1858,13 @@
       "dial": 424,
       "requested": "TCM_HD",
       "tvg_id": "TCM_HD",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "TCM Latin America South (1080p)",
+      "group": "Entretenimiento",
+      "country": "US",
+      "state": "alive",
+      "url": "http://45.171.64.30:6060/play/a014/index.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 426,
