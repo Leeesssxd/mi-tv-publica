@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T03:42:42Z",
+  "generated_at": "2026-12-16T18:56:46Z",
   "requested_total": 139,
-  "found_total": 28,
-  "missing_total": 111,
+  "found_total": 27,
+  "missing_total": 112,
   "found": [
     {
       "dial": 100,
@@ -122,18 +122,6 @@
       "country": "US",
       "state": "alive",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8",
-      "candidate_count": 1
-    },
-    {
-      "dial": 210,
-      "requested": "SONY_HD",
-      "tvg_id": "SONY_HD",
-      "reserved": false,
-      "matched_name": "Sony Channel (Mexico) (720p)",
-      "group": "Entretenimiento",
-      "country": "MX",
-      "state": "alive",
-      "url": "https://streaming.onnethn.com/SONY_HD/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -377,6 +365,7 @@
     "UNIVERSAL_TV_HD",
     "AMC_HD",
     "TNT_NOVELAS_HD",
+    "SONY_HD",
     "TNT_SERIES_HD",
     "ID_HD",
     "A&E_HD",
@@ -964,13 +953,12 @@
       "dial": 210,
       "requested": "SONY_HD",
       "tvg_id": "SONY_HD",
-      "reserved": false,
-      "matched_name": "Sony Channel (Mexico) (720p)",
-      "group": "Entretenimiento",
-      "country": "MX",
-      "state": "alive",
-      "url": "https://streaming.onnethn.com/SONY_HD/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 211,
