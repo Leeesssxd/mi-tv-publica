@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:27:51Z",
+  "generated_at": "2026-12-17T15:08:36Z",
   "requested_total": 139,
   "found_total": 27,
   "missing_total": 112,
@@ -125,15 +125,15 @@
       "candidate_count": 1
     },
     {
-      "dial": 212,
-      "requested": "WARNER_CHANNEL_HD",
-      "tvg_id": "WARNER_CHANNEL_HD",
+      "dial": 210,
+      "requested": "SONY_HD",
+      "tvg_id": "SONY_HD",
       "reserved": false,
-      "matched_name": "Warner Channel Mexico (1080p) [Geo-blocked]",
-      "group": "Peliculas - Cine",
-      "country": "US",
+      "matched_name": "Sony Channel (Mexico) (720p)",
+      "group": "Entretenimiento",
+      "country": "MX",
       "state": "alive",
-      "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
+      "url": "https://streaming.onnethn.com/SONY_HD/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -365,8 +365,8 @@
     "UNIVERSAL_TV_HD",
     "AMC_HD",
     "TNT_NOVELAS_HD",
-    "SONY_HD",
     "TNT_SERIES_HD",
+    "WARNER_CHANNEL_HD",
     "ID_HD",
     "A&E_HD",
     "E!_HD",
@@ -953,12 +953,13 @@
       "dial": 210,
       "requested": "SONY_HD",
       "tvg_id": "SONY_HD",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "Sony Channel (Mexico) (720p)",
+      "group": "Entretenimiento",
+      "country": "MX",
+      "state": "alive",
+      "url": "https://streaming.onnethn.com/SONY_HD/index.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 211,
@@ -975,13 +976,12 @@
       "dial": 212,
       "requested": "WARNER_CHANNEL_HD",
       "tvg_id": "WARNER_CHANNEL_HD",
-      "reserved": false,
-      "matched_name": "Warner Channel Mexico (1080p) [Geo-blocked]",
-      "group": "Peliculas - Cine",
-      "country": "US",
-      "state": "alive",
-      "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 213,
