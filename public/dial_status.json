@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T20:39:18Z",
+  "generated_at": "2026-12-18T04:58:56Z",
   "requested_total": 139,
-  "found_total": 27,
-  "missing_total": 112,
+  "found_total": 25,
+  "missing_total": 114,
   "found": [
     {
       "dial": 100,
@@ -122,18 +122,6 @@
       "country": "US",
       "state": "alive",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8",
-      "candidate_count": 1
-    },
-    {
-      "dial": 210,
-      "requested": "SONY_HD",
-      "tvg_id": "SONY_HD",
-      "reserved": false,
-      "matched_name": "Sony Channel (Mexico) (720p)",
-      "group": "Entretenimiento",
-      "country": "MX",
-      "state": "alive",
-      "url": "https://streaming.onnethn.com/SONY_HD/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -281,18 +269,6 @@
       "candidate_count": 1
     },
     {
-      "dial": 410,
-      "requested": "TNT_HD",
-      "tvg_id": "TNT_HD",
-      "reserved": false,
-      "matched_name": "TNT Sports Premium ArgentinaHD (1080p)",
-      "group": "Noticias",
-      "country": "CL",
-      "state": "alive",
-      "url": "http://181.78.79.131:8000/play/a0q9",
-      "candidate_count": 1
-    },
-    {
       "dial": 424,
       "requested": "TCM_HD",
       "tvg_id": "TCM_HD",
@@ -365,6 +341,7 @@
     "UNIVERSAL_TV_HD",
     "AMC_HD",
     "TNT_NOVELAS_HD",
+    "SONY_HD",
     "TNT_SERIES_HD",
     "WARNER_CHANNEL_HD",
     "ID_HD",
@@ -427,6 +404,7 @@
     "EUROPA_EUROPA_HD",
     "STUDIO_UNIVERSAL_HD",
     "CINEMAX_HD",
+    "TNT_HD",
     "CINEMA_PLATINO_2_DELAY_SD",
     "CINEMA_PLATINO_2_SD",
     "CMC_DELAY_SD",
@@ -953,13 +931,12 @@
       "dial": 210,
       "requested": "SONY_HD",
       "tvg_id": "SONY_HD",
-      "reserved": false,
-      "matched_name": "Sony Channel (Mexico) (720p)",
-      "group": "Entretenimiento",
-      "country": "MX",
-      "state": "alive",
-      "url": "https://streaming.onnethn.com/SONY_HD/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 211,
@@ -1791,13 +1768,12 @@
       "dial": 410,
       "requested": "TNT_HD",
       "tvg_id": "TNT_HD",
-      "reserved": false,
-      "matched_name": "TNT Sports Premium ArgentinaHD (1080p)",
-      "group": "Noticias",
-      "country": "CL",
-      "state": "alive",
-      "url": "http://181.78.79.131:8000/play/a0q9",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 415,
