@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T04:49:45Z",
+  "generated_at": "2026-12-19T14:06:24Z",
   "requested_total": 139,
-  "found_total": 29,
-  "missing_total": 110,
+  "found_total": 30,
+  "missing_total": 109,
   "found": [
     {
       "dial": 100,
@@ -257,6 +257,18 @@
       "candidate_count": 1
     },
     {
+      "dial": 250,
+      "requested": "CARTOON_NETWORK_HD",
+      "tvg_id": "CARTOON_NETWORK_HD",
+      "reserved": false,
+      "matched_name": "Cartoon Network Latin America South Atlantic (1080p)",
+      "group": "Peliculas - Familiar",
+      "country": "US",
+      "state": "alive",
+      "url": "http://158.172.217.18:8000/play/a03a/index.m3u8",
+      "candidate_count": 1
+    },
+    {
       "dial": 261,
       "requested": "TOONCAST_HD",
       "tvg_id": "TOONCAST_HD",
@@ -401,7 +413,6 @@
     "ADULT_SWIM_HD",
     "HOLA_TV_HD",
     "NICK_JR_HD",
-    "CARTOON_NETWORK_HD",
     "DISNEY_JR_HD",
     "CARTOONITO_HD",
     "NICKELODEON_HD",
@@ -1239,12 +1250,13 @@
       "dial": 250,
       "requested": "CARTOON_NETWORK_HD",
       "tvg_id": "CARTOON_NETWORK_HD",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "Cartoon Network Latin America South Atlantic (1080p)",
+      "group": "Peliculas - Familiar",
+      "country": "US",
+      "state": "alive",
+      "url": "http://158.172.217.18:8000/play/a03a/index.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 251,
