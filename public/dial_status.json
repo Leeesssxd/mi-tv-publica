@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T20:32:40Z",
+  "generated_at": "2026-12-19T04:49:45Z",
   "requested_total": 139,
-  "found_total": 28,
-  "missing_total": 111,
+  "found_total": 29,
+  "missing_total": 110,
   "found": [
     {
       "dial": 100,
@@ -113,6 +113,18 @@
       "candidate_count": 1
     },
     {
+      "dial": 208,
+      "requested": "TNT_NOVELAS_HD",
+      "tvg_id": "TNT_NOVELAS_HD",
+      "reserved": false,
+      "matched_name": "TNT Novelas (1080p)",
+      "group": "Noticias",
+      "country": "US",
+      "state": "alive",
+      "url": "http://190.93.224.42/TNT-NOVELAS/index.m3u8",
+      "candidate_count": 1
+    },
+    {
       "dial": 209,
       "requested": "AXN_HD",
       "tvg_id": "AXN_HD",
@@ -130,7 +142,7 @@
       "tvg_id": "SONY_HD",
       "reserved": false,
       "matched_name": "Sony Channel (Mexico) (720p)",
-      "group": "Peliculas - Cine",
+      "group": "Entretenimiento",
       "country": "MX",
       "state": "alive",
       "url": "https://streaming.onnethn.com/SONY_HD/index.m3u8",
@@ -221,6 +233,18 @@
       "candidate_count": 1
     },
     {
+      "dial": 234,
+      "requested": "AZTECA_INTERNACIONAL_HD",
+      "tvg_id": "AZTECA_INTERNACIONAL_HD",
+      "reserved": false,
+      "matched_name": "Azteca Internacional (1080p)",
+      "group": "Familia y TV Abierta",
+      "country": "MX",
+      "state": "alive",
+      "url": "https://azt-mun.otteravision.com/azt/mun/mun.m3u8",
+      "candidate_count": 1
+    },
+    {
       "dial": 236,
       "requested": "TVE_HD",
       "tvg_id": "TVE_HD",
@@ -230,18 +254,6 @@
       "country": "ES",
       "state": "alive",
       "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8",
-      "candidate_count": 1
-    },
-    {
-      "dial": 250,
-      "requested": "CARTOON_NETWORK_HD",
-      "tvg_id": "CARTOON_NETWORK_HD",
-      "reserved": false,
-      "matched_name": "Cartoon Network Latin America South Atlantic (1080p)",
-      "group": "Peliculas - Familiar",
-      "country": "US",
-      "state": "alive",
-      "url": "http://158.172.217.18:8000/play/a03a/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -309,11 +321,11 @@
       "requested": "TCM_HD",
       "tvg_id": "TCM_HD",
       "reserved": false,
-      "matched_name": "TCM Latin America South (1080p)",
-      "group": "Entretenimiento",
-      "country": "US",
+      "matched_name": "TCM (Spain) (1080p)",
+      "group": "Peliculas - Cine",
+      "country": "ES",
       "state": "alive",
-      "url": "http://45.171.64.30:6060/play/a014/index.m3u8",
+      "url": "http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -376,7 +388,6 @@
     "FX_HD",
     "UNIVERSAL_TV_HD",
     "AMC_HD",
-    "TNT_NOVELAS_HD",
     "TNT_SERIES_HD",
     "ID_HD",
     "A&E_HD",
@@ -388,9 +399,9 @@
     "PASIONES_HD",
     "SPACE_HD",
     "ADULT_SWIM_HD",
-    "AZTECA_INTERNACIONAL_HD",
     "HOLA_TV_HD",
     "NICK_JR_HD",
+    "CARTOON_NETWORK_HD",
     "DISNEY_JR_HD",
     "CARTOONITO_HD",
     "NICKELODEON_HD",
@@ -941,12 +952,13 @@
       "dial": 208,
       "requested": "TNT_NOVELAS_HD",
       "tvg_id": "TNT_NOVELAS_HD",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "TNT Novelas (1080p)",
+      "group": "Noticias",
+      "country": "US",
+      "state": "alive",
+      "url": "http://190.93.224.42/TNT-NOVELAS/index.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 209,
@@ -966,7 +978,7 @@
       "tvg_id": "SONY_HD",
       "reserved": false,
       "matched_name": "Sony Channel (Mexico) (720p)",
-      "group": "Peliculas - Cine",
+      "group": "Entretenimiento",
       "country": "MX",
       "state": "alive",
       "url": "https://streaming.onnethn.com/SONY_HD/index.m3u8",
@@ -1181,12 +1193,13 @@
       "dial": 234,
       "requested": "AZTECA_INTERNACIONAL_HD",
       "tvg_id": "AZTECA_INTERNACIONAL_HD",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "Azteca Internacional (1080p)",
+      "group": "Familia y TV Abierta",
+      "country": "MX",
+      "state": "alive",
+      "url": "https://azt-mun.otteravision.com/azt/mun/mun.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 235,
@@ -1226,13 +1239,12 @@
       "dial": 250,
       "requested": "CARTOON_NETWORK_HD",
       "tvg_id": "CARTOON_NETWORK_HD",
-      "reserved": false,
-      "matched_name": "Cartoon Network Latin America South Atlantic (1080p)",
-      "group": "Peliculas - Familiar",
-      "country": "US",
-      "state": "alive",
-      "url": "http://158.172.217.18:8000/play/a03a/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 251,
@@ -1871,11 +1883,11 @@
       "requested": "TCM_HD",
       "tvg_id": "TCM_HD",
       "reserved": false,
-      "matched_name": "TCM Latin America South (1080p)",
-      "group": "Entretenimiento",
-      "country": "US",
+      "matched_name": "TCM (Spain) (1080p)",
+      "group": "Peliculas - Cine",
+      "country": "ES",
       "state": "alive",
-      "url": "http://45.171.64.30:6060/play/a014/index.m3u8",
+      "url": "http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8",
       "candidate_count": 1
     },
     {
