@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T15:51:49Z",
-  "total": 299,
-  "alive": 294,
+  "generated_at": "2026-12-22T21:30:57Z",
+  "total": 302,
+  "alive": 297,
   "unstable": 5,
   "dead": 0,
   "channels": [
@@ -17,8 +17,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 204,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 115,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Azteca 7 (1080p)",
@@ -32,8 +32,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 187,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 122,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "TUDN (1080p)",
@@ -47,8 +47,8 @@
       "status_code": 200,
       "error": "Handshake correcto pero contenido inestable (text/html; charset=UTF-8)",
       "state": "unstable",
-      "ttfb_ms": 933,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 1034,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "FIFA+ Spain (720p)",
@@ -62,8 +62,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 497,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 430,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Conecta TV (720p)",
@@ -77,8 +77,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 465,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 268,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal 56 Castellon (576p) [Not 24/7]",
@@ -92,8 +92,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 910,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 1056,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal 6 Posadas (1080p)",
@@ -107,8 +107,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1523,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 1120,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "ITV Deportes (720p)",
@@ -122,8 +122,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 139,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 222,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "TyC Sports (1080p)",
@@ -137,8 +137,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 227,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 254,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Jalisco TV (720p)",
@@ -152,8 +152,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 73,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 32,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal 22 Nacional (720p) [Geo-blocked]",
@@ -167,8 +167,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 33,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 67,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "ADN 40 (720p)",
@@ -182,8 +182,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 574,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 419,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Justicia TV (720p)",
@@ -197,8 +197,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 318,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 123,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Star Channel Latin America South",
@@ -212,8 +212,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 795,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 425,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "AMC Latin America (1080p)",
@@ -227,8 +227,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 261,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 160,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "TNT Novelas (1080p)",
@@ -242,8 +242,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 443,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 269,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "AXN Latin America South",
@@ -257,8 +257,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 795,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 560,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Sony Channel (720p)",
@@ -272,8 +272,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 456,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 200,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Warner Channel Mexico (1080p) [Geo-blocked]",
@@ -287,8 +287,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 123,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 34,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",Real Madrid TV (1080p)",
@@ -302,8 +302,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 314,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 1235,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"News\",El Confidencial TV (1080p)",
@@ -317,8 +317,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1035,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 910,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "RTV Vida (1080p)",
@@ -332,8 +332,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 704,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 492,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Canal 33 Madrid (720p)",
@@ -347,8 +347,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 802,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 608,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Telemadrid HD (1080p)",
@@ -362,23 +362,23 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 262,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 188,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
-      "name": "Real Madrid TV English HD (1080p)",
+      "name": "Real Madrid TV English",
       "group": "Deportes",
       "country": "ES",
-      "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
+      "url": "http://88.212.15.50/live/real_madrid_tv/index.m3u8",
       "backup_urls": [],
       "logo": "https://i.imgur.com/5pMo7dL.png",
-      "tvg_id": "RealMadridTVEnglish.es@HD",
+      "tvg_id": "RealMadridTVEnglish.es@SD",
       "alive": true,
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 277,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 241,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Telemundo Internacional (1080p)",
@@ -392,8 +392,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 130,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 81,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "USA Network Latin America (1080p)",
@@ -407,8 +407,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 130,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 78,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Comedy Central Latin America (1080p)",
@@ -422,8 +422,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 445,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 270,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "El Gourmet South (1080p)",
@@ -437,8 +437,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 517,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 510,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Lifetime Latin America Mexico (1080p)",
@@ -452,8 +452,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 99,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 45,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Antena 3 Internacional (1080p)",
@@ -467,8 +467,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 188,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 130,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Azteca Internacional (1080p)",
@@ -482,8 +482,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 73,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 312,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "TVE Star HD (1080p)",
@@ -497,8 +497,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 536,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 341,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Nick Jr. Latin America (1080p)",
@@ -512,8 +512,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 100,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 45,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Cartoon Network Latin America South Atlantic (1080p)",
@@ -527,8 +527,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 385,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 276,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Disney Jr. Latin America (1080p)",
@@ -542,8 +542,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 366,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 113,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Tooncast (1080p)",
@@ -557,8 +557,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 594,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 422,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "EWTN Espana (1080p)",
@@ -572,8 +572,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 302,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 629,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "FOX (1080p)",
@@ -587,8 +587,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 299,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 183,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Filmex Clasico (1080p) [Geo-blocked]",
@@ -602,8 +602,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 207,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 349,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Xtrema Cine Clasico",
@@ -617,8 +617,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 453,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 184,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Todo Novelas (1080p)",
@@ -632,8 +632,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 569,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 480,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Diez TV Las Villas (1080p)",
@@ -647,8 +647,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1246,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 629,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Canal 3 Las Heras (720p)",
@@ -662,8 +662,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 82,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 16,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Panico (576p)",
@@ -677,8 +677,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 338,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 915,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "TNT Sports Premium ArgentinaHD (1080p)",
@@ -692,8 +692,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 267,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 154,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "TCM (1080p)",
@@ -707,8 +707,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 500,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 295,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "MultiPremier (1080p)",
@@ -722,8 +722,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 229,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 120,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Cinecanal South",
@@ -737,8 +737,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 789,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 588,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Milenio Television (720p)",
@@ -752,8 +752,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 556,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 1214,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal 26 (1080p)",
@@ -767,8 +767,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 175,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 445,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "RTN (720p) [Not 24/7]",
@@ -782,8 +782,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1736,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 1152,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Golden Plus (1080p)",
@@ -797,8 +797,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 192,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 86,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Filmex (1080p) [Geo-blocked]",
@@ -812,8 +812,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 401,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 128,
+      "checked_at": "2026-12-22T21:30:46Z"
     },
     {
       "name": "8NTV (1080p)",
@@ -827,8 +827,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 256,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 326,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Antena TV (1080p)",
@@ -842,8 +842,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 173,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 251,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "B15 Fresnillo (1080p)",
@@ -857,8 +857,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 343,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 225,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "B15 Zacatecas (1080p)",
@@ -872,8 +872,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 433,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 255,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Canal 10 Durango (1080p)",
@@ -887,8 +887,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 223,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 361,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Icrtv Colima (1080p)",
@@ -902,8 +902,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 181,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 274,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "IERTBCS Canal 8.2 (1080p) [Not 24/7]",
@@ -917,8 +917,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 309,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 227,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Nayarit Comunica (1080p)",
@@ -932,8 +932,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 409,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 253,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "RCG TV (1080p)",
@@ -947,8 +947,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 482,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 192,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "RTQ Queretaro (1080p)",
@@ -962,8 +962,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 443,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 289,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "SIPSE TV 8.1 (1080p) [Not 24/7]",
@@ -977,8 +977,23 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 366,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 351,
+      "checked_at": "2026-12-22T21:30:48Z"
+    },
+    {
+      "name": "SIPSE TVCUN 8.1 (1080p) [Not 24/7]",
+      "group": "Familia y TV Abierta",
+      "country": "MX",
+      "url": "https://webprod.sipse.com.mx:8080/show/tvcun.m3u8",
+      "backup_urls": [],
+      "logo": "https://i.imgur.com/uiTgClU.png",
+      "tvg_id": "SIPSETVCUN81.mx@SD",
+      "alive": true,
+      "status_code": 200,
+      "error": null,
+      "state": "alive",
+      "ttfb_ms": 207,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Sistema Michoacano de TV (1080p) [Not 24/7]",
@@ -992,8 +1007,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 308,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 183,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Tele Yucatan (1080p) [Geo-blocked]",
@@ -1007,8 +1022,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 161,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 40,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Telemax XEWH-TDT (1080p)",
@@ -1022,8 +1037,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 312,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 37,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TV Cuatro 4.2 (1080p)",
@@ -1037,8 +1052,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 161,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 215,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TV Mar La Paz (1080p)",
@@ -1052,8 +1067,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 32,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 190,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TV Mar Los Cabos (1080p)",
@@ -1067,8 +1082,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 32,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 191,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TV Mar Puerto Vallarta (1080p)",
@@ -1082,8 +1097,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 31,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 49,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TV UG (1080p) [Not 24/7]",
@@ -1097,23 +1112,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 162,
-      "checked_at": "2026-12-22T15:51:39Z"
-    },
-    {
-      "name": "UMTV (1080p) [Not 24/7]",
-      "group": "Familia y TV Abierta",
-      "country": "MX",
-      "url": "https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8",
-      "backup_urls": [],
-      "logo": "https://i.imgur.com/sjxVdPh.png",
-      "tvg_id": "UMTV.mx@SD",
-      "alive": true,
-      "status_code": 200,
-      "error": null,
-      "state": "alive",
-      "ttfb_ms": 54,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 111,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Unison TV (1080p) [Not 24/7]",
@@ -1127,8 +1127,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 405,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 307,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "California Medios TV (720p)",
@@ -1142,8 +1142,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 56,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 40,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal 33 Tijuana (720p)",
@@ -1157,8 +1157,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 33,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 149,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal 44 (720p) [Not 24/7]",
@@ -1172,8 +1172,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 32,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 160,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Lobo TV (720p)",
@@ -1187,8 +1187,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 53,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 40,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Mexiquense TV (720p)",
@@ -1202,8 +1202,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 32,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 49,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Nueve TV (720p)",
@@ -1217,8 +1217,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 31,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 49,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TVP Culiacan (720p) [Not 24/7]",
@@ -1232,8 +1232,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 54,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 40,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TVP Los Mochis (720p) [Not 24/7]",
@@ -1247,8 +1247,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 54,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 41,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TVP Mazatlan (720p) [Not 24/7]",
@@ -1262,8 +1262,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 54,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 36,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TVP Obregon (720p) [Not 24/7]",
@@ -1277,8 +1277,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 53,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 37,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Ultra TV Puebla (720p) [Not 24/7]",
@@ -1292,8 +1292,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 99,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 50,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Vision Television (720p)",
@@ -1307,8 +1307,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 535,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 348,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Claro Cinema (1080p)",
@@ -1322,8 +1322,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 186,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 105,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Popcorn Central (1080p)",
@@ -1337,8 +1337,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 322,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 386,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "CineLatino (720p)",
@@ -1352,8 +1352,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 227,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 121,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "MyTime Movie Network (720p)",
@@ -1367,8 +1367,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 537,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 314,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Az Corazon (720p)",
@@ -1382,8 +1382,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 191,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 81,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "El Chavo TV (720p)",
@@ -1397,8 +1397,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 276,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 262,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "National Geographic (1080p)",
@@ -1412,8 +1412,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 133,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 82,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "History (720p)",
@@ -1427,8 +1427,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 483,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 208,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Discovery Home & Health Latin America South",
@@ -1442,8 +1442,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 601,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 426,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "AMX Noticias (720p) [Not 24/7]",
@@ -1457,8 +1457,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 33,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 48,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal Parlamento del Congreso de Jalisco (720p) [Not 24/7]",
@@ -1472,8 +1472,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 55,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 113,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TeleFormula (720p)",
@@ -1487,8 +1487,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 665,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 603,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "VA+ Noticias",
@@ -1502,8 +1502,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 55,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 41,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Bandamax (1080p)",
@@ -1517,8 +1517,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 217,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 105,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Canal Once (1080p)",
@@ -1532,8 +1532,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 250,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 210,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "CreaLaTV (1080p)",
@@ -1547,8 +1547,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 713,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 458,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "MC (1080p)",
@@ -1562,8 +1562,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 224,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 408,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "UAA TV (1080p)",
@@ -1577,8 +1577,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 31,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 50,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "VB Media TV (1080p)",
@@ -1592,8 +1592,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 563,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 308,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "XHBZC-TDT (1080p) [Not 24/7]",
@@ -1607,8 +1607,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 57,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 38,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "XHFGL-TDT (1080p)",
@@ -1622,8 +1622,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 210,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 125,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "ZAZ (1080p)",
@@ -1637,8 +1637,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 406,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 635,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "CB TV Michoacan (720p)",
@@ -1652,8 +1652,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 53,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 36,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Eclipse TV (720p)",
@@ -1667,8 +1667,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 326,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 147,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Expresa TV (720p)",
@@ -1682,8 +1682,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 33,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 51,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "ILCE Canal 15 Summa Saberes (720p)",
@@ -1697,8 +1697,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 314,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 339,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Presumiendo Mexico (720p)",
@@ -1712,8 +1712,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 55,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 41,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "SICOM Television XHPBZC-TDT (720p) [Not 24/7]",
@@ -1727,8 +1727,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 578,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 440,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Teleplay Sureste (720p)",
@@ -1742,8 +1742,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 281,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 439,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TRC TV (720p)",
@@ -1757,8 +1757,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 33,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 50,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TV Lobo (720p)",
@@ -1772,8 +1772,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 33,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 51,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "TV Migrante (720p)",
@@ -1787,8 +1787,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 53,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 36,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "XHIJ-TDT (720p) [Not 24/7]",
@@ -1802,8 +1802,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 32,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 49,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "XHTTG-TDT (720p)",
@@ -1817,8 +1817,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 100,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 49,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "XHUNES-TDT (720p)",
@@ -1832,8 +1832,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 335,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 183,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "XHGV-TDT (360p) [Not 24/7]",
@@ -1847,8 +1847,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 31,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 49,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "BAMOS TV (1080p) [Not 24/7]",
@@ -1862,8 +1862,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 476,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 209,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Monte Maria (1080p)",
@@ -1877,8 +1877,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 31,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 156,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Acustik TV (720p)",
@@ -1892,8 +1892,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 55,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 37,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Alcance TV (720p)",
@@ -1907,8 +1907,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 277,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 115,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Turistik TV (720p)",
@@ -1922,8 +1922,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 417,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 207,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "WeatherSpy (720p)",
@@ -1937,8 +1937,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 312,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 151,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Maria Vision (360p) [Not 24/7]",
@@ -1952,8 +1952,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 272,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 148,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal 11 de la Costa (1080p)",
@@ -1967,8 +1967,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1461,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 142,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal 21 TV (1080p)",
@@ -1982,8 +1982,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1524,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 1204,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "El Trece (1080p)",
@@ -1997,8 +1997,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 735,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 532,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Estrella TV (1080p)",
@@ -2012,8 +2012,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 374,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 264,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Telemax (1080p)",
@@ -2027,8 +2027,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 559,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 389,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "TV Publica Fueguina (1080p)",
@@ -2042,8 +2042,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 864,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 740,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Canal Hollywood (1080p)",
@@ -2057,8 +2057,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 517,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 415,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Cine Friki (1080p)",
@@ -2072,8 +2072,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 690,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 350,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Cine Western (1080p)",
@@ -2087,8 +2087,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 896,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 526,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Cine.Ar (1080p)",
@@ -2102,8 +2102,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 397,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 288,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Bom Cine (576p)",
@@ -2117,23 +2117,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 416,
-      "checked_at": "2026-12-22T15:51:38Z"
-    },
-    {
-      "name": "Cosmos Tv SD",
-      "group": "Peliculas - Cine",
-      "country": "AR",
-      "url": "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
-      "backup_urls": [],
-      "logo": "https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png",
-      "tvg_id": "CosmosTv.ar@SD",
-      "alive": true,
-      "status_code": 200,
-      "error": null,
-      "state": "alive",
-      "ttfb_ms": 489,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 364,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Atrescine (1080i)",
@@ -2147,8 +2132,23 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 182,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 106,
+      "checked_at": "2026-12-22T21:30:47Z"
+    },
+    {
+      "name": "Cosmos Tv",
+      "group": "Peliculas - Cine",
+      "country": "AR",
+      "url": "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
+      "backup_urls": [],
+      "logo": "https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png",
+      "tvg_id": "CosmosTv.ar@HD",
+      "alive": true,
+      "status_code": 200,
+      "error": null,
+      "state": "alive",
+      "ttfb_ms": 558,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Pluto TV Catastrofes",
@@ -2162,8 +2162,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 139,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 890,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Pluto TV Cine de autor",
@@ -2177,8 +2177,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 108,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 84,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Pluto TV Cine Romantico",
@@ -2192,8 +2192,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 130,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 105,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Pluto TV Invasion Alien",
@@ -2207,8 +2207,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 117,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 107,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Pluto TV Psycho",
@@ -2222,8 +2222,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 112,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 351,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Pluto TV Western ES",
@@ -2237,8 +2237,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 117,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 175,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "SensaCine TV x Pluto",
@@ -2252,8 +2252,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 126,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 124,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Xtrema Accion",
@@ -2267,8 +2267,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 426,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 237,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "3Cat Plats bruts (1080p)",
@@ -2282,8 +2282,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1104,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 669,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "BBC Drama (1080p)",
@@ -2297,8 +2297,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 178,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 160,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Primired (1080p) [Not 24/7]",
@@ -2312,8 +2312,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 316,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 229,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Squirrel (576p)",
@@ -2327,8 +2327,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 391,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 369,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Medium",
@@ -2342,8 +2342,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 143,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 99,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Pluto TV Zombies",
@@ -2357,8 +2357,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 154,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 97,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Comedia a lo bestia de Pluto TV",
@@ -2372,8 +2372,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 141,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 735,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Pluto TV Cine Comedia",
@@ -2387,8 +2387,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 110,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 82,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Pluto TV Comedia made in Spain",
@@ -2402,8 +2402,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 279,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 124,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Xtrema Terror",
@@ -2417,8 +2417,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 271,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 145,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Clan (1080p)",
@@ -2432,8 +2432,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 388,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 272,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Estrella Games (1080p)",
@@ -2447,8 +2447,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 178,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 159,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Mr Bean Animated ES (1080p)",
@@ -2462,8 +2462,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 421,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 234,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Plim Plim (1080p)",
@@ -2477,8 +2477,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 227,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 143,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "TVG Infantil (1080p)",
@@ -2492,8 +2492,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 394,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 447,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Bob Esponja (720p)",
@@ -2507,8 +2507,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 366,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 109,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Boing (720p)",
@@ -2522,8 +2522,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 148,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 101,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "NatureTime ES (1080p)",
@@ -2537,8 +2537,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 306,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 214,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "AlternaTV (720p) [Not 24/7]",
@@ -2552,8 +2552,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1191,
-      "checked_at": "2026-12-22T15:51:39Z"
+      "ttfb_ms": 719,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "DAZN 3 Spain (1080p)",
@@ -2567,8 +2567,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 338,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 488,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "DAZN F1 (1080p)",
@@ -2582,8 +2582,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 292,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 488,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Esport3 Originals (1080p) [Not 24/7]",
@@ -2597,8 +2597,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 339,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 288,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Red Bull TV ES (1080p)",
@@ -2612,8 +2612,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 128,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 375,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Vinx TV (1080p)",
@@ -2627,8 +2627,23 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 620,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 407,
+      "checked_at": "2026-12-22T21:30:47Z"
+    },
+    {
+      "name": "Canal Showsport (720p)",
+      "group": "Deportes",
+      "country": "AR",
+      "url": "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
+      "backup_urls": [],
+      "logo": "https://i.imgur.com/0L9tW3Z.png",
+      "tvg_id": "CanalShowsport.ar@SD",
+      "alive": true,
+      "status_code": 200,
+      "error": null,
+      "state": "alive",
+      "ttfb_ms": 494,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Teledeporte (720p) [Geo-blocked]",
@@ -2642,8 +2657,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 397,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 504,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "DAZN 1 Spain",
@@ -2657,8 +2672,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 294,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 287,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Canal Extremadura (1080p)",
@@ -2672,8 +2687,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 190,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 128,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Estrella News (1080p)",
@@ -2687,8 +2702,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 261,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 253,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "12tv Alicante (1080p)",
@@ -2702,8 +2717,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1115,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 1296,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "8 TV Cadiz (1080p) [Not 24/7]",
@@ -2717,8 +2732,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 271,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 109,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Aire de Santa Fe (1080p)",
@@ -2732,8 +2747,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 102,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 107,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Arabi TV Yecla (1080p)",
@@ -2747,8 +2762,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 749,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 643,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Beteve (1080p)",
@@ -2762,8 +2777,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 308,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 191,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "BurrianaTeVe (1080p)",
@@ -2777,8 +2792,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 827,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 629,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Canal 10 Goya (1080p)",
@@ -2792,8 +2807,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 451,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 305,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Canal 2 de Ushuaia (1080p)",
@@ -2807,8 +2822,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1870,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 1696,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Canal 2 Gualeguay (1080p)",
@@ -2822,8 +2837,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 259,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 179,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Canal 2 Misiones (1080p)",
@@ -2837,8 +2852,23 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 818,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 698,
+      "checked_at": "2026-12-22T21:30:49Z"
+    },
+    {
+      "name": "Canal 20 Villa Maria (1080p)",
+      "group": "Entretenimiento",
+      "country": "AR",
+      "url": "https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8",
+      "backup_urls": [],
+      "logo": "https://i.imgur.com/PaQH5JM.png",
+      "tvg_id": "Canal20VillaMaria.ar@SD",
+      "alive": true,
+      "status_code": 200,
+      "error": null,
+      "state": "alive",
+      "ttfb_ms": 2097,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Canal 3 Arroyito (1080p)",
@@ -2852,8 +2882,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 607,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 610,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Canal 3 La Pampa (1080p)",
@@ -2867,8 +2897,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 419,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 266,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Canal 4 Catalunya (1080p)",
@@ -2882,8 +2912,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 192,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 42,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal 4 Jujuy (1080p)",
@@ -2897,8 +2927,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1098,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 880,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Canal 4 Mallorca (1080p)",
@@ -2912,8 +2942,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 64,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 129,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal 7 Neuquen (1080p)",
@@ -2927,8 +2957,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 390,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 206,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Canal 7 Salta (1080p)",
@@ -2942,8 +2972,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1429,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 130,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Canal San Roque (1080p) [Not 24/7]",
@@ -2957,8 +2987,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 383,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 342,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Canal Taronja Anoia (1080p)",
@@ -2972,8 +3002,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1629,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 1125,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "CanalCosta Huelva (1080p)",
@@ -2987,8 +3017,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 341,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 212,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Caras TV (1080p)",
@@ -3002,8 +3032,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 742,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 624,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Condavision (1080p)",
@@ -3017,8 +3047,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 316,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 114,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Costa Noroeste TV Sanlucar de Barrameda (1080p) [Not 24/7]",
@@ -3032,8 +3062,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 898,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 774,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Diez TV Ubeda (1080p)",
@@ -3047,8 +3077,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1250,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 592,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Distrito TV (1080p)",
@@ -3062,8 +3092,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 617,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 465,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "DKISS (1080p)",
@@ -3077,8 +3107,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 146,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 98,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Eco TV (1080p)",
@@ -3092,8 +3122,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 62,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 58,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "El 33 Originals (1080p) [Not 24/7]",
@@ -3107,8 +3137,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 316,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 227,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "El Nueve (1080p)",
@@ -3122,8 +3152,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 61,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 16,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "El Toro TV (1080p)",
@@ -3137,8 +3167,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 680,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 511,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Emporda TV (1080p)",
@@ -3152,8 +3182,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 659,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 427,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "ETB2 On (1080p)",
@@ -3167,8 +3197,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 252,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 195,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Fuerteventura TV (1080p)",
@@ -3182,8 +3212,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 820,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 547,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Historia HD (1080p)",
@@ -3197,8 +3227,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 116,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 131,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Huelva TV (1080p)",
@@ -3212,8 +3242,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 534,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 363,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Interalmeria TV (1080p)",
@@ -3227,8 +3257,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 505,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 347,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "La 100 (1080p)",
@@ -3242,8 +3272,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 140,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 120,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "La 8 Mediterraneo (1080p)",
@@ -3257,8 +3287,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 823,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 528,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Canal Taronja Comarques Centrals (1080p) [Not 24/7]",
@@ -3272,8 +3302,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 885,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 610,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Canal Taronja Osona i Moianes (1080p) [Not 24/7]",
@@ -3287,8 +3317,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 892,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 616,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Canal Terrassa (1080p)",
@@ -3302,8 +3332,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1313,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 1044,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",TV Sabadell-Valles (1080p)",
@@ -3317,8 +3347,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 956,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 616,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",VOTV Valles Oriental (1080p)",
@@ -3332,8 +3362,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1158,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 885,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "MTV Latin America (1080p)",
@@ -3347,8 +3377,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 61,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 16,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Music TV Granada (1080p) [Not 24/7]",
@@ -3362,8 +3392,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 142,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 97,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "NET TV (1080p)",
@@ -3377,8 +3407,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 308,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 576,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Pequeradio (1080p)",
@@ -3392,8 +3422,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 914,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 510,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Platzi TV (1080p)",
@@ -3407,8 +3437,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 374,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 207,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Popular TV Murcia (1080p) [Not 24/7]",
@@ -3422,8 +3452,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 79,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 19,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Punt 3 (1080p)",
@@ -3437,8 +3467,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 731,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 498,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Radio Bocairent TV (1080p) [Not 24/7]",
@@ -3452,8 +3482,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 305,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 192,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Radiocanal (1080p)",
@@ -3467,8 +3497,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 385,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 305,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Santa Fe Canal (1080p)",
@@ -3482,8 +3512,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1578,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 1236,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Tac12 Camp de Tarragona (1080p)",
@@ -3497,8 +3527,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 681,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 254,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Tele Elx (1080p)",
@@ -3512,8 +3542,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 466,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 318,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Telecinco (1080p)",
@@ -3527,8 +3557,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 147,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 98,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Telefe Internacional (1080p)",
@@ -3542,8 +3572,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 190,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 76,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Telefe Tucuman (1080p)",
@@ -3557,8 +3587,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 626,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 462,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Telemino (1080p)",
@@ -3572,8 +3602,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 298,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 200,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Telemotril (1080p)",
@@ -3587,8 +3617,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 747,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 459,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Teleonuba (1080p)",
@@ -3602,8 +3632,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 67,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 29,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Telesol (1080p)",
@@ -3617,8 +3647,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 427,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 226,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "TeleVigo (1080p) [Not 24/7]",
@@ -3632,8 +3662,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 82,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 19,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Telpin TV Canal 2 HD (1080p)",
@@ -3647,8 +3677,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1678,
-      "checked_at": "2026-12-22T15:51:44Z"
+      "ttfb_ms": 726,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "TV Almassora (1080p)",
@@ -3662,8 +3692,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 647,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 479,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "TV BRICS Spanish (1080p)",
@@ -3677,8 +3707,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1485,
-      "checked_at": "2026-12-22T15:51:44Z"
+      "ttfb_ms": 1438,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "TV4 La Vall (1080p)",
@@ -3692,8 +3722,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 780,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 560,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "TVOMIX (1080p)",
@@ -3707,8 +3737,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 573,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 297,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Volver (1080p)",
@@ -3722,8 +3752,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 395,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 255,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Xaloa Telebista (1080p)",
@@ -3737,8 +3767,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 834,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 689,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Activa TV (720p)",
@@ -3752,8 +3782,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 994,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 749,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Afortunadas TV (720p)",
@@ -3767,8 +3797,23 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 144,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 98,
+      "checked_at": "2026-12-22T21:30:50Z"
+    },
+    {
+      "name": "Azahares Radiovisual Multimedia (720p)",
+      "group": "Entretenimiento",
+      "country": "AR",
+      "url": "https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8",
+      "backup_urls": [],
+      "logo": "https://i.imgur.com/g1BFoSs.png",
+      "tvg_id": "AzaharesRadiovisualMultimedia.ar@SD",
+      "alive": true,
+      "status_code": 200,
+      "error": null,
+      "state": "alive",
+      "ttfb_ms": 189,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Bayres TV (720p)",
@@ -3782,8 +3827,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1295,
-      "checked_at": "2026-12-22T15:51:44Z"
+      "ttfb_ms": 941,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "BCN Gospel TV HD (720p)",
@@ -3797,8 +3842,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 660,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 474,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Cadena103.TV (720p)",
@@ -3812,8 +3857,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 316,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 129,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Canal 2 Mar del Plata (720p)",
@@ -3827,8 +3872,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 455,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 205,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Canal 2 NexTV Rafaela (720p)",
@@ -3842,8 +3887,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 220,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 203,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Canal 4 Esquel (720p)",
@@ -3857,8 +3902,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 66,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 25,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Canal 4 Mancha Centro (720p) [Not 24/7]",
@@ -3872,8 +3917,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 982,
-      "checked_at": "2026-12-22T15:51:44Z"
+      "ttfb_ms": 622,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Canal 7 Jujuy (720p)",
@@ -3887,8 +3932,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 357,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 153,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Canal 7 TV (720p)",
@@ -3902,8 +3947,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 62,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 42,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Canal 8 Mar del Plata (720p) [Not 24/7]",
@@ -3917,8 +3962,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 778,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 409,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Canal 9 Link (720p)",
@@ -3932,8 +3977,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 423,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 955,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "Canal 9 Resistencia (720p)",
@@ -3947,8 +3992,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 284,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 1955,
+      "checked_at": "2026-12-22T21:30:53Z"
     },
     {
       "name": "Canal Donana (720p) [Not 24/7]",
@@ -3962,23 +4007,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1078,
-      "checked_at": "2026-12-22T15:51:44Z"
-    },
-    {
-      "name": "Canal Malaga RTV (720p) [Not 24/7]",
-      "group": "Entretenimiento",
-      "country": "ES",
-      "url": "https://canalmalaga-tv-live.flumotion.com/playlist.m3u8",
-      "backup_urls": [],
-      "logo": "https://i.imgur.com/QSUOxtM.png",
-      "tvg_id": "CanalMalagaRTV.es@SD",
-      "alive": true,
-      "status_code": 200,
-      "error": null,
-      "state": "alive",
-      "ttfb_ms": 838,
-      "checked_at": "2026-12-22T15:51:44Z"
+      "ttfb_ms": 930,
+      "checked_at": "2026-12-22T21:30:52Z"
     },
     {
       "name": "3Cat Cameres del temps (1080p)",
@@ -3992,8 +4022,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 318,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 2,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "3CatInfo (1080p)",
@@ -4007,8 +4037,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 369,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 227,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Almeria 24h TV (1080p)",
@@ -4022,8 +4052,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 978,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 652,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Atlantico Television (1080p)",
@@ -4037,8 +4067,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 543,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 369,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Bon Dia TV (1080p)",
@@ -4052,8 +4082,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 338,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 237,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "C5N (1080p)",
@@ -4067,8 +4097,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 397,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 280,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "Canal Orbe 21 (1080p)",
@@ -4082,8 +4112,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 199,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 84,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Canal Sur Andalucia (1080p)",
@@ -4097,8 +4127,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 629,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 509,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Chacra TV (1080p)",
@@ -4112,8 +4142,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 371,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 209,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "El Pais TV (1080p)",
@@ -4127,8 +4157,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 534,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 500,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "ETB 1 (1080p) [Geo-blocked]",
@@ -4142,8 +4172,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 286,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 241,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "ETB 2 (1080p) [Geo-blocked]",
@@ -4157,8 +4187,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 350,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 281,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "ETB Events 1 (1080p)",
@@ -4172,8 +4202,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 514,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 346,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "ETB1 On (1080p)",
@@ -4187,8 +4217,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 208,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 115,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "La 1 (1080p)",
@@ -4202,8 +4232,23 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 314,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 154,
+      "checked_at": "2026-12-22T21:30:49Z"
+    },
+    {
+      "name": "Logos TV (1080p) [Not 24/7]",
+      "group": "Otros",
+      "country": "ES",
+      "url": "https://streamer1.streamhost.org/salive/logosH/master.m3u8",
+      "backup_urls": [],
+      "logo": "https://i.imgur.com/Kr3U3Ub.png",
+      "tvg_id": "LogosTV.es@SD",
+      "alive": true,
+      "status_code": 200,
+      "error": null,
+      "state": "alive",
+      "ttfb_ms": 844,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "M95 Television Marbella (1080p) [Not 24/7]",
@@ -4217,8 +4262,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 792,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 489,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Mirame TV (1080p)",
@@ -4232,8 +4277,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 364,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 187,
+      "checked_at": "2026-12-22T21:30:49Z"
     },
     {
       "name": "Negocios TV (1080p)",
@@ -4247,8 +4292,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 828,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 688,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Nortevision (1080p)",
@@ -4262,8 +4307,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 514,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 428,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "OcioNews TV (1080p)",
@@ -4277,8 +4322,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 597,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 546,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Television Canaria (1080p)",
@@ -4292,8 +4337,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 236,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 87,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Television Consciente (1080p)",
@@ -4307,8 +4352,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 582,
-      "checked_at": "2026-12-22T15:51:42Z"
+      "ttfb_ms": 387,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "Trece (1080p)",
@@ -4322,8 +4367,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 965,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 833,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "VIVE TV (1080p)",
@@ -4337,8 +4382,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 1662,
-      "checked_at": "2026-12-22T15:51:44Z"
+      "ttfb_ms": 94,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "24 Horas (720p)",
@@ -4352,8 +4397,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 167,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 106,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "24 Horas Catalunya (720p)",
@@ -4367,8 +4412,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 158,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 100,
+      "checked_at": "2026-12-22T21:30:50Z"
     },
     {
       "name": "A Punt (720p)",
@@ -4382,8 +4427,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 326,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 348,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "A24 (720p)",
@@ -4397,8 +4442,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 626,
-      "checked_at": "2026-12-22T15:51:43Z"
+      "ttfb_ms": 566,
+      "checked_at": "2026-12-22T21:30:51Z"
     },
     {
       "name": "South Park Version Original",
@@ -4412,8 +4457,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 195,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 717,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "Vaya semanita",
@@ -4427,8 +4472,8 @@
       "status_code": 200,
       "error": null,
       "state": "alive",
-      "ttfb_ms": 220,
-      "checked_at": "2026-12-22T15:51:38Z"
+      "ttfb_ms": 127,
+      "checked_at": "2026-12-22T21:30:47Z"
     },
     {
       "name": "GikTVMX (720p)",
@@ -4442,8 +4487,8 @@
       "status_code": 200,
       "error": "Handshake correcto pero contenido inestable (text/plain; charset=utf-8)",
       "state": "unstable",
-      "ttfb_ms": 473,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 220,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "PSN (288p)",
@@ -4457,8 +4502,8 @@
       "status_code": 200,
       "error": "Handshake correcto pero contenido inestable (text/plain; charset=utf-8)",
       "state": "unstable",
-      "ttfb_ms": 144,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 183,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "PSN Canal 45.2 (288p)",
@@ -4472,8 +4517,8 @@
       "status_code": 200,
       "error": "Handshake correcto pero contenido inestable (text/plain; charset=utf-8)",
       "state": "unstable",
-      "ttfb_ms": 147,
-      "checked_at": "2026-12-22T15:51:40Z"
+      "ttfb_ms": 203,
+      "checked_at": "2026-12-22T21:30:48Z"
     },
     {
       "name": "La Septima (1080p)",
@@ -4487,8 +4532,8 @@
       "status_code": 200,
       "error": "Handshake correcto pero contenido inestable (application/dash+xml)",
       "state": "unstable",
-      "ttfb_ms": 694,
-      "checked_at": "2026-12-22T15:51:41Z"
+      "ttfb_ms": 466,
+      "checked_at": "2026-12-22T21:30:50Z"
     }
   ]
 }
