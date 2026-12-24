@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T15:44:01Z",
+  "generated_at": "2026-12-24T21:21:21Z",
   "requested_total": 139,
-  "found_total": 31,
-  "missing_total": 108,
+  "found_total": 29,
+  "missing_total": 110,
   "found": [
     {
       "dial": 100,
@@ -110,6 +110,18 @@
       "country": "US",
       "state": "alive",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8",
+      "candidate_count": 1
+    },
+    {
+      "dial": 204,
+      "requested": "FX_HD",
+      "tvg_id": "FX_HD",
+      "reserved": false,
+      "matched_name": "FX (Mexico) (1080p)",
+      "group": "Entretenimiento",
+      "country": "MX",
+      "state": "alive",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -305,30 +317,6 @@
       "candidate_count": 1
     },
     {
-      "dial": 301,
-      "requested": "FOX",
-      "tvg_id": "FOX",
-      "reserved": false,
-      "matched_name": "FOX (1080p)",
-      "group": "Deportes",
-      "country": "MX",
-      "state": "alive",
-      "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
-      "candidate_count": 1
-    },
-    {
-      "dial": 403,
-      "requested": "PANICO_DELAY_SD",
-      "tvg_id": "PANICO_DELAY_SD",
-      "reserved": false,
-      "matched_name": "Panico (576p)",
-      "group": "Peliculas - Terror",
-      "country": "MX",
-      "state": "alive",
-      "url": "http://181.78.8.199:8000/play/a0bt/index.m3u8",
-      "candidate_count": 1
-    },
-    {
       "dial": 410,
       "requested": "TNT_HD",
       "tvg_id": "TNT_HD",
@@ -350,18 +338,6 @@
       "country": "ES",
       "state": "alive",
       "url": "http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8",
-      "candidate_count": 1
-    },
-    {
-      "dial": 430,
-      "requested": "MULTIPREMIER_HD",
-      "tvg_id": "MULTIPREMIER_HD",
-      "reserved": false,
-      "matched_name": "MultiPremier (1080p)",
-      "group": "Peliculas - Cine",
-      "country": "MX",
-      "state": "alive",
-      "url": "http://168.196.127.137:6001/play/a08n/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -409,7 +385,6 @@
     "BBC_NEWS_HD",
     "DW_LATINOAMÉRICA_SD",
     "TV5_MONDE_SD",
-    "FX_HD",
     "UNIVERSAL_TV_HD",
     "TNT_SERIES_HD",
     "ID_HD",
@@ -448,6 +423,7 @@
     "ESNE_SD",
     "ENLACE_SD",
     "FILM_&_ARTS_HD",
+    "FOX",
     "ESPN_HD",
     "TVC_DEPORTES_HD",
     "ESPN_2_HD",
@@ -466,6 +442,7 @@
     "WWB_SD",
     "CINEMA_PLATINO_DELAY_SD",
     "CINEMA_PLATINO_HD",
+    "PANICO_DELAY_SD",
     "PANICO_HD",
     "SONY_MOVIES",
     "EUROPA_EUROPA_HD",
@@ -478,6 +455,7 @@
     "EUROCHANNEL_SD",
     "CINE_LATINO_SD",
     "MULTICINEMA_HD",
+    "MULTIPREMIER_HD",
     "CÍNEMA_HD",
     "VIDEO_ROLA_HD",
     "CLIC_HD",
@@ -941,12 +919,13 @@
       "dial": 204,
       "requested": "FX_HD",
       "tvg_id": "FX_HD",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "FX (Mexico) (1080p)",
+      "group": "Entretenimiento",
+      "country": "MX",
+      "state": "alive",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 206,
@@ -1562,13 +1541,12 @@
       "dial": 301,
       "requested": "FOX",
       "tvg_id": "FOX",
-      "reserved": false,
-      "matched_name": "FOX (1080p)",
-      "group": "Deportes",
-      "country": "MX",
-      "state": "alive",
-      "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 302,
@@ -1772,13 +1750,12 @@
       "dial": 403,
       "requested": "PANICO_DELAY_SD",
       "tvg_id": "PANICO_DELAY_SD",
-      "reserved": false,
-      "matched_name": "Panico (576p)",
-      "group": "Peliculas - Terror",
-      "country": "MX",
-      "state": "alive",
-      "url": "http://181.78.8.199:8000/play/a0bt/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 404,
@@ -1940,13 +1917,12 @@
       "dial": 430,
       "requested": "MULTIPREMIER_HD",
       "tvg_id": "MULTIPREMIER_HD",
-      "reserved": false,
-      "matched_name": "MultiPremier (1080p)",
-      "group": "Peliculas - Cine",
-      "country": "MX",
-      "state": "alive",
-      "url": "http://168.196.127.137:6001/play/a08n/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 431,
