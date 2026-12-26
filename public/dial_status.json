@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T21:20:12Z",
+  "generated_at": "2026-12-26T05:26:46Z",
   "requested_total": 139,
-  "found_total": 32,
-  "missing_total": 107,
+  "found_total": 31,
+  "missing_total": 108,
   "found": [
     {
       "dial": 100,
@@ -14,18 +14,6 @@
       "country": "MX",
       "state": "alive",
       "url": "https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8",
-      "candidate_count": 1
-    },
-    {
-      "dial": 102,
-      "requested": "LAS_ESTRELLAS_HD",
-      "tvg_id": "LAS_ESTRELLAS_HD",
-      "reserved": false,
-      "matched_name": "Las Estrellas",
-      "group": "Familia y TV Abierta",
-      "country": "MX",
-      "state": "alive",
-      "url": "https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -157,7 +145,7 @@
       "group": "Noticias",
       "country": "US",
       "state": "alive",
-      "url": "http://190.93.224.42/TNT-NOVELAS/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a01k/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -229,7 +217,7 @@
       "group": "Peliculas - Comedia",
       "country": "US",
       "state": "alive",
-      "url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a01d/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -391,6 +379,7 @@
   ],
   "missing": [
     "AZTECA_UNO_HD",
+    "LAS_ESTRELLAS_HD",
     "CANAL_4_GDL_HD",
     "CANAL_5_LOCAL_HD",
     "MÁS_VISIÓN_HD",
@@ -526,13 +515,12 @@
       "dial": 102,
       "requested": "LAS_ESTRELLAS_HD",
       "tvg_id": "LAS_ESTRELLAS_HD",
-      "reserved": false,
-      "matched_name": "Las Estrellas",
-      "group": "Familia y TV Abierta",
-      "country": "MX",
-      "state": "alive",
-      "url": "https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 103,
@@ -993,7 +981,7 @@
       "group": "Noticias",
       "country": "US",
       "state": "alive",
-      "url": "http://190.93.224.42/TNT-NOVELAS/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a01k/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -1120,7 +1108,7 @@
       "group": "Peliculas - Comedia",
       "country": "US",
       "state": "alive",
-      "url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a01d/index.m3u8",
       "candidate_count": 1
     },
     {
