@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T15:22:27Z",
+  "generated_at": "2026-12-27T20:44:07Z",
   "requested_total": 139,
-  "found_total": 32,
-  "missing_total": 107,
+  "found_total": 30,
+  "missing_total": 109,
   "found": [
     {
       "dial": 100,
@@ -110,18 +110,6 @@
       "country": "US",
       "state": "alive",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8",
-      "candidate_count": 1
-    },
-    {
-      "dial": 204,
-      "requested": "FX_HD",
-      "tvg_id": "FX_HD",
-      "reserved": false,
-      "matched_name": "FX (Mexico) (1080p)",
-      "group": "Entretenimiento",
-      "country": "MX",
-      "state": "alive",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -365,18 +353,6 @@
       "candidate_count": 1
     },
     {
-      "dial": 424,
-      "requested": "TCM_HD",
-      "tvg_id": "TCM_HD",
-      "reserved": false,
-      "matched_name": "TCM (Spain) (1080p)",
-      "group": "Peliculas - Cine",
-      "country": "ES",
-      "state": "alive",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8",
-      "candidate_count": 1
-    },
-    {
       "dial": 431,
       "requested": "CINECANAL_HD",
       "tvg_id": "CINECANAL_HD",
@@ -421,6 +397,7 @@
     "BBC_NEWS_HD",
     "DW_LATINOAMÉRICA_SD",
     "TV5_MONDE_SD",
+    "FX_HD",
     "UNIVERSAL_TV_HD",
     "ID_HD",
     "A&E_HD",
@@ -486,6 +463,7 @@
     "CMC_DELAY_SD",
     "CMC_SD",
     "EUROCHANNEL_SD",
+    "TCM_HD",
     "CINE_LATINO_SD",
     "MULTICINEMA_HD",
     "MULTIPREMIER_HD",
@@ -952,13 +930,12 @@
       "dial": 204,
       "requested": "FX_HD",
       "tvg_id": "FX_HD",
-      "reserved": false,
-      "matched_name": "FX (Mexico) (1080p)",
-      "group": "Entretenimiento",
-      "country": "MX",
-      "state": "alive",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 206,
@@ -1919,13 +1896,12 @@
       "dial": 424,
       "requested": "TCM_HD",
       "tvg_id": "TCM_HD",
-      "reserved": false,
-      "matched_name": "TCM (Spain) (1080p)",
-      "group": "Peliculas - Cine",
-      "country": "ES",
-      "state": "alive",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 426,
