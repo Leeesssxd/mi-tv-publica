@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:43:50Z",
+  "generated_at": "2026-12-28T19:01:11Z",
   "requested_total": 139,
   "found_total": 30,
   "missing_total": 109,
@@ -161,18 +161,6 @@
       "candidate_count": 1
     },
     {
-      "dial": 212,
-      "requested": "WARNER_CHANNEL_HD",
-      "tvg_id": "WARNER_CHANNEL_HD",
-      "reserved": false,
-      "matched_name": "Warner Channel Mexico (1080p) [Geo-blocked]",
-      "group": "Peliculas - Cine",
-      "country": "US",
-      "state": "alive",
-      "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
-      "candidate_count": 1
-    },
-    {
       "dial": 214,
       "requested": "TELEMUNDO_HD",
       "tvg_id": "TELEMUNDO_HD",
@@ -194,6 +182,18 @@
       "country": "US",
       "state": "alive",
       "url": "http://138.121.15.230:9002/USA/index.m3u8",
+      "candidate_count": 1
+    },
+    {
+      "dial": 219,
+      "requested": "COMEDY_CENTRAL_HD",
+      "tvg_id": "COMEDY_CENTRAL_HD",
+      "reserved": false,
+      "matched_name": "Comedy Central Latin America (1080p)",
+      "group": "Peliculas - Comedia",
+      "country": "US",
+      "state": "alive",
+      "url": "http://38.250.174.39:8199/play/a01d/index.m3u8",
       "candidate_count": 1
     },
     {
@@ -400,11 +400,11 @@
     "FX_HD",
     "UNIVERSAL_TV_HD",
     "TNT_NOVELAS_HD",
+    "WARNER_CHANNEL_HD",
     "ID_HD",
     "A&E_HD",
     "E!_HD",
     "ATRESERIES_HD",
-    "COMEDY_CENTRAL_HD",
     "CORAZÓN_HD",
     "MAS_CHIC_SD",
     "DISCOVERY_H&H_HD",
@@ -1011,13 +1011,12 @@
       "dial": 212,
       "requested": "WARNER_CHANNEL_HD",
       "tvg_id": "WARNER_CHANNEL_HD",
-      "reserved": false,
-      "matched_name": "Warner Channel Mexico (1080p) [Geo-blocked]",
-      "group": "Peliculas - Cine",
-      "country": "US",
-      "state": "alive",
-      "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
-      "candidate_count": 1
+      "reserved": true,
+      "matched_name": null,
+      "group": null,
+      "country": null,
+      "state": "reserved",
+      "url": null
     },
     {
       "dial": 213,
@@ -1091,12 +1090,13 @@
       "dial": 219,
       "requested": "COMEDY_CENTRAL_HD",
       "tvg_id": "COMEDY_CENTRAL_HD",
-      "reserved": true,
-      "matched_name": null,
-      "group": null,
-      "country": null,
-      "state": "reserved",
-      "url": null
+      "reserved": false,
+      "matched_name": "Comedy Central Latin America (1080p)",
+      "group": "Peliculas - Comedia",
+      "country": "US",
+      "state": "alive",
+      "url": "http://38.250.174.39:8199/play/a01d/index.m3u8",
+      "candidate_count": 1
     },
     {
       "dial": 220,
